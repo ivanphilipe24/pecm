@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANTIGRAVITY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main Menu -->
+    <div id="menu" class="screen">
+        <div class="menu-content">
+            <h1 class="title">ANTIGRAVITY</h1>
+            <p class="subtitle">O labirinto escureceu.<br>O caçador virou a presa.</p>
+            <button id="play-btn">[ INICIAR SOBREVIVÊNCIA ]</button>
+            <div class="lore">
+                <p>O chão afunda sob seus pés trêmulos. O familiar zumbido neon foi substituído pelo gotejar doentio e pelo estalo mastigatório de dentes afiados.</p>
+                <p>Você não está comendo. Você é a comida.</p>
+                <p>W A S D para se mover. Sua lanterna pisca quando o pânico se instala.</p>
+            </div>
+        </div>
+        <!-- Efeitos visuais no fundo do menu -->
+        <div class="menu-static"></div>
+    </div>
+
+    <!-- Interface In-Game / Overlays -->
+    <div id="score-wrap" style="display:none;">
+        MEMÓRIAS RESTANTES: <span id="dots-left">---</span>
+    </div>
+
+    <div id="overlay" class="screen" style="display:none;">
+        <div class="overlay-content">
+            <h2 id="msg-title"></h2>
+            <p id="msg-sub"></p>
+        </div>
+    </div>
+
+    <!-- Jogo -->
+    <canvas id="game-canvas"></canvas>
+
+    <!-- Post process scanlines overlay for pure horror aesthetic -->
+    <div id="scanlines"></div>
+
+    <!-- Pause Button -->
+    <button id="pause-btn" style="display:none;">PAUSE</button>
+
+    <!-- Pause Menu Overlay -->
+    <div id="pause-menu" class="screen" style="display:none;">
+        <div class="overlay-content">
+            <h2 class="title">PAUSADO</h2>
+            <button id="resume-btn">[ CONTINUAR ]</button>
+            <button id="restart-btn" style="margin-top: 20px; font-size: 1.2rem; border-color: #444; color: #888;">[ REINICIAR ]</button>
+        </div>
+    </div>
+
+    <script src="js/map.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/entity.js"></script>
+    <script src="js/renderer.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
